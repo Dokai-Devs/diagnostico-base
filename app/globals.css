@@ -1,0 +1,115 @@
+:root {
+  --fondo: #f6f5f3;
+  --tarjeta: #ffffff;
+  --linea: #e6e4df;
+  --texto: #18181b;
+  --suave: #57534e;
+  --marca: #f47b20;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+body {
+  margin: 0;
+}
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 24px;
+  background: var(--tarjeta);
+  border-bottom: 1px solid var(--linea);
+}
+
+.marca {
+  font-weight: 700;
+}
+
+.barra nav {
+  display: flex;
+  gap: 16px;
+}
+
+.barra a {
+  color: var(--suave);
+  text-decoration: none;
+}
+
+.barra a:hover {
+  color: var(--texto);
+}
+
+.contenido {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 0 0 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: var(--tarjeta);
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+}
+
+.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--suave);
+}
+
+.formulario input {
+  min-width: 200px;
+  padding: 8px 10px;
+  font: inherit;
+  color: var(--texto);
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+}
+
+.formulario button {
+  padding: 9px 16px;
+  font: inherit;
+  font-weight: 600;
+  color: #0e0e11;
+  background: var(--marca);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--tarjeta);
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--linea);
+}
+
+th {
+  font-size: 13px;
+  color: var(--suave);
+}

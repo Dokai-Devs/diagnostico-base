@@ -1,0 +1,29 @@
+{
+  "name": "diagnostico-base",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App de base para el diagnóstico práctico de la formación de DokaiDevs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "predev": "node scripts/check-node.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:reset": "node scripts/check-node.mjs && node scripts/db-reset.mjs",
+    "sql": "node scripts/check-node.mjs && node scripts/sql.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.3.7",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
