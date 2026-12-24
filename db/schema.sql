@@ -4,6 +4,7 @@ CREATE TABLE clientes (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   nombre TEXT NOT NULL,
   email TEXT,
+  telefono TEXT,
   creado_en TEXT NOT NULL DEFAULT (datetime('now', 'localtime'))
 );
 

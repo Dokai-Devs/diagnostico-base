@@ -1,0 +1,2 @@
+-- TAREAS EN CURSO POR CLIENTE
+SELECT c.nombre as Cliente, count(*) as Tareas_en_curso FROM clientes c JOIN proyectos p ON c.id = p.cliente_id  JOIN tareas t ON p.id = t.proyecto_id WHERE t.estado = 'en_curso' GROUP BY c.id;

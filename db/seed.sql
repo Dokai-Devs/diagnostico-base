@@ -1,10 +1,10 @@
 -- Datos de ejemplo: negocios inventados para practicar.
 
-INSERT INTO clientes (nombre, email) VALUES
-  ('Panadería La Espiga', 'hola@laespiga.example'),
-  ('Estudio Contable Ríos', 'contacto@estudiorios.example'),
-  ('Gimnasio Norte', NULL),
-  ('Veterinaria Patitas', 'turnos@patitas.example');
+INSERT INTO clientes (nombre, email, telefono) VALUES
+  ('Panadería La Espiga', 'hola@laespiga.example',NULL),
+  ('Estudio Contable Ríos', 'contacto@estudiorios.example',NULL),
+  ('Gimnasio Norte', NULL ,NULL),
+  ('Veterinaria Patitas', 'turnos@patitas.example', 12345678);
 
 INSERT INTO proyectos (cliente_id, nombre, estado) VALUES
   (1, 'Pedidos por WhatsApp', 'en_curso'),

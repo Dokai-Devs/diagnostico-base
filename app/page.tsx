@@ -7,8 +7,10 @@ async function agregarCliente(formData: FormData) {
   "use server";
   const nombre = String(formData.get("nombre") ?? "").trim();
   const email = String(formData.get("email") ?? "").trim();
+  const telefono = String(formData.get("telefono") ?? "").trim();
   if (!nombre) return;
-  crearCliente({ nombre, email: email || null });
+  if (!email && !telefono) return;
+  crearCliente({ nombre, email: email || null, telefono: telefono || null });
   revalidatePath("/");
 }
 
@@ -30,6 +32,10 @@ export default async function ClientesPage() {
           Email
           <input name="email" type="email" />
         </label>
+        <label>
+          Telefono
+          <input name="telefono" type="tel" />
+        </label>
         <button type="submit">Agregar cliente</button>
       </form>
 
@@ -38,6 +44,7 @@ export default async function ClientesPage() {
           <tr>
             <th>Nombre</th>
             <th>Email</th>
+            <th>Telefono</th>
             <th>Alta</th>
           </tr>
         </thead>
@@ -46,6 +53,7 @@ export default async function ClientesPage() {
             <tr key={c.id}>
               <td>{c.nombre}</td>
               <td>{c.email ?? "—"}</td>
+              <td>{c.telefono ?? "—"}</td>
               <td>{c.creado_en.slice(0, 10)}</td>
             </tr>
           ))}
